@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/colorBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👨‍⚕️ Consult a Doctor"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose a doctor to contact:"
+            android:textSize="16sp"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Doctor 1 -->
+        <Button
+            android:id="@+id/btnDrJohn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dr. John Mwangi - General Practitioner"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+        <Button
+            android:id="@+id/btnChatDrJohn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chat with Dr . John Mwangi on whatsapp"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Doctor 2 -->
+        <Button
+            android:id="@+id/btnDrGrace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dr. Grace Achieng - Pediatrician"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+        <Button
+            android:id="@+id/btnChatDrGrace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chat with Dr . Grace on whatsapp"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+
+        <!-- Doctor 3 -->
+        <Button
+            android:id="@+id/btnDrAli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dr. Ali Hussein - Cardiologist"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/btnChatDrAli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chat with Dr . Ali on whatsapp"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+
+    </LinearLayout>
+</ScrollView>

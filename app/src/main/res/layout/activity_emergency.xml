@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/colorBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚨 Emergency Help"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorAccent"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call for emergency help instantly:"
+            android:textSize="16sp"
+            android:textColor="@color/colorTextPrimary"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Call Ambulance -->
+        <Button
+            android:id="@+id/btnAmbulance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚑 Call Ambulance"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:backgroundTint="@color/colorAccent"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Call Police -->
+        <Button
+            android:id="@+id/btnPolice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👮 Call Police"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Call Fire Brigade -->
+        <Button
+            android:id="@+id/btnFire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Call Fire Brigade"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:backgroundTint="@color/colorPrimary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Call Red Cross -->
+        <Button
+            android:id="@+id/btnRedCross"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⛑️ Call Kenya Red Cross"
+            android:textAllCaps="false"
+            android:textSize="18sp"
+            android:backgroundTint="@color/colorPrimaryDark"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>

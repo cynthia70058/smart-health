@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🏥 Smart Health Kenya"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnFirstAid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="First Aid Guide"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnConsultDoctor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consult Doctor"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnEmergency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emergency Contacts"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnOrderMedicine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order Medicine"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnNearbyHospitals"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nearby Hospitals" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,25 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- My logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="500dp"
+        android:layout_height="600dp"
+        android:src="@drawable/splash_logo"
+    android:layout_centerInParent="true"/>
+
+    <!-- Optional: a loading animation under the logo -->
+    <ProgressBar
+        android:id="@+id/loading_spinner"
+        style="?android:attr/progressBarStyleSmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logoImage"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"/>
+
+</RelativeLayout>
